@@ -1,2 +1,2 @@
 # JOOP
-JavaScript Object Oriented Programming.
+JavaScript Object Oriented Programming (JOOP) more like POOP.
